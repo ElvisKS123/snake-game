@@ -5,9 +5,9 @@
 
 export const Config = {
   // Canvas settings
-  CANVAS_WIDTH: 600,
-  CANVAS_HEIGHT: 600,
-  GRID_SIZE: 20,
+  CANVAS_WIDTH: 450,
+  CANVAS_HEIGHT: 450,
+  GRID_SIZE: 18,
   
   // Game settings
   INITIAL_SPEED: 100, // milliseconds per frame
@@ -21,17 +21,17 @@ export const Config = {
   
   // Colors
   COLORS: {
-    background: '#1a1a2e',
-    grid: '#16213e',
+    background: '#0a0a0a',
+    grid: '#1a1a1a',
     snake: {
-      head: '#00ff88',
-      body: '#00cc6a',
+      head: '#00ff00',
+      body: '#00cc00',
       gradient: true
     },
-    food: '#ff0066',
+    food: '#808080',
     text: '#ffffff',
-    textSecondary: '#a0a0a0',
-    overlay: 'rgba(0, 0, 0, 0.7)'
+    textSecondary: '#808080',
+    overlay: 'rgba(0, 0, 0, 0.85)'
   },
   
   // Scoring
@@ -65,13 +65,20 @@ export const Config = {
     ARROW_LEFT: 'ArrowLeft',
     ARROW_RIGHT: 'ArrowRight',
     W: 'w',
+    W_UPPER: 'W',
     A: 'a',
+    A_UPPER: 'A',
     S: 's',
+    S_UPPER: 'S',
     D: 'd',
+    D_UPPER: 'D',
     SPACE: ' ',
     P: 'p',
+    P_UPPER: 'P',
     R: 'r',
-    M: 'm' // Toggle audio
+    R_UPPER: 'R',
+    M: 'm',
+    M_UPPER: 'M' // Toggle audio
   },
   
   // Difficulty levels

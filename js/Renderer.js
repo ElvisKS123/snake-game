@@ -157,40 +157,21 @@ export class Renderer {
   }
 
   /**
-   * Draw score display
+   * Draw score display (deprecated - now shown externally)
    */
   drawScore(score, highScore) {
-    this.ctx.fillStyle = Config.COLORS.text;
-    this.ctx.font = 'bold 20px Arial, sans-serif';
-    this.ctx.textAlign = 'left';
-    this.ctx.textBaseline = 'top';
-    this.ctx.fillText(`Score: ${score}`, 10, 10);
-    
-    this.ctx.fillStyle = Config.COLORS.textSecondary;
-    this.ctx.font = '16px Arial, sans-serif';
-    this.ctx.fillText(`High Score: ${highScore}`, 10, 35);
+    // Score and high score are now displayed outside the canvas
+    // This method is kept for backward compatibility but does nothing
   }
 
   /**
-   * Draw game statistics
+   * Draw game statistics (deprecated - now shown externally)
    * @param {Object} stats - Game statistics
    * @param {string} difficulty - Current difficulty level
    */
   drawStats(stats, difficulty) {
-    this.ctx.fillStyle = Config.COLORS.textSecondary;
-    this.ctx.font = '14px Arial, sans-serif';
-    this.ctx.textAlign = 'right';
-    this.ctx.textBaseline = 'top';
-    
-    const x = this.canvas.width - 10;
-    let y = 10;
-    const lineHeight = 20;
-    
-    this.ctx.fillText(`Difficulty: ${difficulty}`, x, y);
-    y += lineHeight;
-    this.ctx.fillText(`Food Eaten: ${stats.foodEaten}`, x, y);
-    y += lineHeight;
-    this.ctx.fillText(`Time: ${stats.timePlayed}s`, x, y);
+    // Stats are now displayed outside the canvas
+    // This method is kept for backward compatibility but does nothing
   }
 
   /**

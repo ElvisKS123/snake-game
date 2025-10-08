@@ -52,6 +52,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // Setup difficulty selector
     setupDifficultySelector(game);
     
+    // Setup stats update loop
+    setupStatsUpdater(game);
+    
     // Store game instance globally for debugging
     window.game = game;
     
@@ -128,9 +131,55 @@ function setupDifficultySelector(game) {
         // Update active state
         difficultyContainer.querySelectorAll('.difficulty-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
+        // Update difficulty display
+        updateStatsDisplay(game);
       });
       difficultyContainer.appendChild(btn);
     });
+  }
+}
+
+/**
+ * Setup stats updater - updates external stat displays
+ */
+function setupStatsUpdater(game) {
+  // Update stats display initially
+  updateStatsDisplay(game);
+  
+  // Update stats display every 100ms
+  setInterval(() => {
+    updateStatsDisplay(game);
+  }, 100);
+}
+
+/**
+ * Update the external stats display
+ */
+function updateStatsDisplay(game) {
+  const state = game.getState();
+  
+  // Update score
+  const scoreDisplay = document.getElementById('scoreDisplay');
+  if (scoreDisplay) {
+    scoreDisplay.textContent = state.score;
+  }
+  
+  // Update high score
+  const highScoreDisplay = document.getElementById('highScoreDisplay');
+  if (highScoreDisplay) {
+    highScoreDisplay.textContent = state.highScore;
+  }
+  
+  // Update difficulty
+  const difficultyDisplay = document.getElementById('difficultyDisplay');
+  if (difficultyDisplay) {
+    difficultyDisplay.textContent = state.difficulty;
+  }
+  
+  // Update time
+  const timeDisplay = document.getElementById('timeDisplay');
+  if (timeDisplay) {
+    timeDisplay.textContent = state.stats.timePlayed + 's';
   }
 }
 
