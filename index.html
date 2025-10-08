@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional Snake Game - Classic arcade game with modern design">
+  <meta name="author" content="Professional Software Engineer">
+  <title>Snake Game - Professional Edition</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="title">🐍 SNAKE GAME</h1>
+      <p class="subtitle">Professional Edition</p>
+    </header>
+
+    <!-- Game Container -->
+    <div class="game-wrapper">
+      <!-- Canvas -->
+      <canvas id="gameCanvas" class="game-canvas"></canvas>
+      
+      <!-- Game Info Panel -->
+      <div class="info-panel">
+        <div class="info-section">
+          <h2>Controls</h2>
+          <div class="controls-grid">
+            <div class="control-item">
+              <span class="key">↑ ↓ ← →</span>
+              <span class="desc">Move</span>
+            </div>
+            <div class="control-item">
+              <span class="key">W A S D</span>
+              <span class="desc">Move</span>
+            </div>
+            <div class="control-item">
+              <span class="key">SPACE</span>
+              <span class="desc">Start</span>
+            </div>
+            <div class="control-item">
+              <span class="key">P</span>
+              <span class="desc">Pause</span>
+            </div>
+            <div class="control-item">
+              <span class="key">R</span>
+              <span class="desc">Restart</span>
+            </div>
+            <div class="control-item">
+              <span class="key">M</span>
+              <span class="desc">Audio</span>
+            </div>
+            <div class="control-item">
+              <span class="key">TAP</span>
+              <span class="desc">Mobile</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-section">
+          <h2>Game Buttons</h2>
+          <div class="button-group">
+            <button id="startBtn" class="game-btn start-btn">Start Game</button>
+            <button id="pauseBtn" class="game-btn pause-btn">Pause</button>
+            <button id="restartBtn" class="game-btn restart-btn">Restart</button>
+          </div>
+        </div>
+
+        <div class="info-section">
+          <h2>Difficulty Level</h2>
+          <div id="difficultyContainer" class="difficulty-container"></div>
+        </div>
+
+        
+        <div class="info-section">
+          <h2>Features</h2>
+          <ul class="features">
+            <li>✨ Smooth particle effects</li>
+            <li>🎨 Modern gradient design</li>
+            <li>💾 High score persistence</li>
+            <li>⚡ 4 difficulty levels</li>
+            <li>🎮 Touch & keyboard controls</li>
+            <li>🔊 Dynamic sound effects</li>
+            <li>📊 Real-time statistics</li>
+            <li>🚀 60 FPS performance</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Built with ❤️ by KB</p>
+    </footer>
+  </div>
+
+  <!-- Load game scripts as ES6 modules -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
