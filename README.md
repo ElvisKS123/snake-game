@@ -1,4 +1,4 @@
-# Professional Snake Game 🐍
+# Snake Game 🐍
 
 A modern, professional implementation of the classic Snake game having Features with advanced game mechanics, particle effects, sound system, and mobile support.
 
